@@ -1,4 +1,4 @@
-title: iPose
+title: Glowpose
 description: Legal documents
 defaults:
   - scope: {path: ""}

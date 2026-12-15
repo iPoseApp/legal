@@ -1,5 +1,5 @@
 ---
-title: iPose — Legal
+title: Glowpose — Legal
 ---
 
 - [Privacy Policy](privacy)

@@ -1,12 +1,12 @@
 ---
-title: iPose — Privacy Policy
+title: Glowpose — Privacy Policy
 ---
 
 # Privacy Policy
 
 Last updated: 15 December 2026
 
-iPose ("the app") shows you poses and coaches you live with the camera until your pose matches. This policy explains
+Glowpose ("the app") shows you poses and coaches you live with the camera until your pose matches. This policy explains
 what the app collects and what it does not.
 
 ## Your camera and photos stay on your phone
