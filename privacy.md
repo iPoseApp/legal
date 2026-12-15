@@ -4,7 +4,7 @@ title: iPose — Privacy Policy
 
 # Privacy Policy
 
-Last updated: 13 December 2026
+Last updated: 15 December 2026
 
 iPose ("the app") shows you poses and coaches you live with the camera until your pose matches. This policy explains
 what the app collects and what it does not.
@@ -31,6 +31,26 @@ and **not used for tracking** across other companies' apps or websites:
 
 We do not collect your name, email address, contacts, location or advertising identifier (IDFA). The first name you may
 type during onboarding stays on your phone.
+
+## Your choice about usage analytics
+
+- **EU, EEA, United Kingdom and Switzerland:** usage analytics is **off** until you allow it. The app asks you once;
+  if you choose "Don't Allow", no usage data is collected.
+- **Other countries:** usage analytics is on; you can turn it off at any time.
+- In every country you can change your choice at any time in the app: **Settings → Share usage data**. Turning it off
+  stops collection and deletes the analytics identifier on your phone.
+- Crash reports are always sent, because we need them to keep the app working (legitimate interest). They contain no
+  photos, no camera images and nothing that identifies you.
+
+**Legal basis (GDPR):** usage analytics is based on your consent where consent is required, and on our legitimate
+interest in improving the app elsewhere; crash reports on our legitimate interest; purchase records on the performance
+of your subscription contract.
+
+## Your rights
+
+Depending on where you live (for example under the GDPR or UK GDPR), you can ask for access to, correction or deletion
+of data about your installation, object to or restrict its processing, and withdraw your consent at any time. Write to
+us at the address below. You can also complain to your local data protection authority.
 
 ## Payments
 
@@ -70,5 +90,7 @@ aliburakbarac@gmail.com
 - Kimliğine bağlı olmayan ve takip için kullanılmayan sınırlı veriler topluyoruz: uygulama kullanımı ve hata raporları
   (Google Firebase), abonelik durumu (RevenueCat, Apple).
 - Adın, e-postan, konumun, rehberin ve reklam kimliğin (IDFA) toplanmaz. Onboarding'de yazdığın isim telefonunda kalır.
+- AB, AEA, İngiltere ve İsviçre'de kullanım analitiği sen izin verene kadar kapalıdır; uygulama bir kez sorar. Diğer
+  ülkelerde açıktır. Her yerde Ayarlar → Kullanım verisi paylaş'tan istediğin zaman kapatabilirsin.
 - Ödemeleri Apple işler; ödeme bilgilerini görmeyiz.
 - İletişim: aliburakbarac@gmail.com
